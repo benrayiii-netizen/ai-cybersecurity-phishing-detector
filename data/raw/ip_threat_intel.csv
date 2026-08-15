@@ -1,0 +1,5 @@
+ip_address,country,known_bad,threat_type,intel_source
+10.10.10.5,Russia,True,Suspicious Geo,Local Threat Intel
+88.44.21.100,Unknown,True,Brute Force Source,Local Threat Intel
+192.168.1.10,United States,False,Internal/Trusted,Local Threat Intel
+172.16.0.8,United States,False,Internal/Trusted,Local Threat Intel

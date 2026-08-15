@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+logs/*.csv
+data/processed/*.csv
+
+models/*.pkl
+
+.env
+.DS_Store
+data/raw/phishing_email.csv
